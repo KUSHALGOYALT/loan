@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "Block-A",
+        "area_sq_m": 1500.5,
+        "description": "Residential Plot A"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.5946, 12.9716],
+            [77.5956, 12.9716],
+            [77.5956, 12.9726],
+            [77.5946, 12.9726],
+            [77.5946, 12.9716]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "Block-B",
+        "area_sq_m": 2000.0,
+        "description": "Commercial Plot B"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.5956, 12.9716],
+            [77.5966, 12.9716],
+            [77.5966, 12.9726],
+            [77.5956, 12.9726],
+            [77.5956, 12.9716]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "Block-C",
+        "area_sq_m": 1800.25,
+        "description": "Mixed Use Plot C"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.5966, 12.9716],
+            [77.5976, 12.9716],
+            [77.5976, 12.9726],
+            [77.5966, 12.9726],
+            [77.5966, 12.9716]
+          ]
+        ]
+      }
+    }
+  ]
+}
